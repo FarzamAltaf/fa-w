@@ -1,0 +1,293 @@
+@media only screen and (max-width: 768px) {
+  .hide-icons-mobile .ant-menu-item-icon {
+    display: none;
+  }
+  .hide-icons-mobile .ant-menu-item {
+    justify-content: center;
+  }
+}
+
+.transparent-button {
+  background-color: transparent !important;
+  border: none;
+}
+
+.banner {
+  position: relative;
+  overflow: hidden;
+  height: 100vh; /* Full-screen height */
+  background-image: url("./assets/banner.jpg");
+  background-size: cover;
+  background-position: top;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center; /* Horizontally center */
+  align-items: center; /* Vertically center */
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.795); /* Overlay */
+  backdrop-filter: blur(7px);
+  /* z-index: 1; */
+}
+
+.banner .container {
+  position: relative;
+  z-index: 1; /* Above the video and overlay */
+  text-align: center; /* Optional: If you want text centered horizontally */
+}
+
+@keyframes slideInLeftToRight {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.text-slide-animation {
+  animation: slideInLeftToRight 1.5s ease-in-out forwards;
+}
+
+.text-slide-animationOne {
+  animation: slideInLeftToRight 1s ease-in-out forwards;
+}
+
+@keyframes slideIn {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.5s ease forwards;
+}
+
+.domain {
+  border-radius: 25px;
+}
+
+.ant-menu-light {
+  background-color: #fff !important;
+}
+
+.ant-menu-light .ant-menu-item {
+  color: #333 !important;
+}
+
+.ant-menu-light .ant-menu-item:hover {
+  background-color: #e5e5e5 !important;
+  color: #2ec4b6 !important;
+}
+
+.ant-menu-light .ant-menu-item-selected {
+  background-color: #2ec4b6 !important;
+  color: #fff !important;
+}
+
+.ant-tabs-ink-bar {
+  background-color: #2ec4b6 !important;
+  height: 50px !important;
+  transition: all 0.3s ease !important;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active {
+  background-color: #000 !important;
+}
+
+.ant-tabs-tab:hover {
+  background-color: #ffffff !important;
+  outline: 1px solid #00000069;
+}
+
+.ant-tabs-tab:hover .ant-tabs-tab-btn {
+  color: #000 !important;
+}
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #fff !important;
+  /* font-weight: 600 !important; */
+}
+
+.ant-tabs-tab .ant-tabs-tab-btn {
+  color: rgb(0, 0, 0);
+}
+
+.custom-tab-label {
+  padding: 5px 10px !important;
+}
+
+/* .ant-tabs-tab:hover .ant-tabs-tab-btn {
+  font-weight: 500;
+  } */
+
+.ant-tabs-tab {
+  padding: 10px 30px;
+  border-radius: 50px !important;
+  background-color: #ffffff00 !important;
+  /* justify-content: center; */
+  padding: 10px 16px !important;
+  margin: 10px 36px !important;
+  transition: background-color 0.5s ease-in-out !important;
+}
+
+@media only screen and (max-width: 550px) {
+  .ant-tabs-ink-bar {
+    height: 2px !important;
+  }
+  .ant-tabs-tab {
+    margin: 10px 5px !important;
+  }
+  .banner {
+    height: 93vh;
+  }
+}
+
+/* .myTab {
+  min-height: 600px !important;
+  } */
+
+.ant-tabs-content-holder {
+  min-height: 400px !important;
+}
+
+/* .ant-tabs-tabpane {
+  padding: 20px !important;
+} */
+
+.biscuits {
+  background-color: rgb(0, 0, 0);
+  position: relative;
+  background-size: cover;
+  backdrop-filter: blur(10px);
+  background-position: top;
+  background-attachment: fixed;
+  padding: 70px;
+  height: auto; /* Remove fixed height */
+  overflow: visible; /* Allow content to expand with the page */
+}
+
+.biscuits span {
+  position: relative;
+  color: white;
+  z-index: 1;
+}
+
+.biscuits::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(0, 0, 0);
+  /* z-index: 1; */
+}
+
+.textOne {
+  position: absolute;
+  opacity: 0.1;
+}
+
+.textTwo {
+  position: absolute;
+  opacity: 1;
+  width: 0%; /* Set initial width to 0% */
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.gsapPhoto {
+  border-radius: 350px;
+}
+
+.navLinks {
+  background-color: #00000015;
+}
+
+.navLinks:hover {
+  background-color: #00000030;
+}
+
+.hexagon {
+  width: 65px; /* Adjust size as needed */
+  height: 65px; /* Adjust size as needed */
+  position: relative;
+  display: inline-block;
+  overflow: hidden; /* To hide overflow from rounded corners */
+}
+
+.hexagon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  clip-path: polygon(
+    27% 10%,
+    73% 10%,
+    95% 50%,
+    73% 90%,
+    27% 90%,
+    5% 50%
+  ); /* Original hexagon shape */
+  background: #ccc; /* Background color or image */
+  transition: 0.3s ease; /* For smooth transition when resized */
+  transform: rotate(90deg); /* Rotates both by 90 degrees */
+}
+
+.hexagon-img {
+  /* Simulating rounded corners */
+  -webkit-mask-image: radial-gradient(circle, white 85%, transparent 90%);
+  mask-image: radial-gradient(circle, white 85%, transparent 90%);
+}
+
+.image {
+  transform: rotate(-90deg); /* Keep the image upright */
+}
+
+.line-container {
+  display: flex; /* Aligns items horizontally */
+  align-items: center; /* Centers items vertically */
+}
+.line-container .text {
+  margin: 0 20px;
+}
+
+.line {
+  flex-grow: 1; /* Allows lines to grow and fill available space */
+  height: 1px; /* Thickness of the line */
+  background-color: #6868685b; /* Color of the line, change as needed */
+  /* margin: 0 0px; */
+}
+.myBanner {
+  -webkit-text-stroke: 0.5px #c1c1c1; /* Set the stroke width and color */
+  -webkit-text-fill-color: #c1c1c1; /* Set the stroke width and color */
+  color: white; /* Set the text color to white or any desired color */
+}
+
+.custom-skeleton {
+  background-color: transparent; /* Background color ko transparent rakhein */
+}
+
+.custom-skeleton-row {
+  background-color: rgba(
+    255,
+    0,
+    0,
+    0.3
+  ); /* Aap yahan apna desired color set karein */
+}

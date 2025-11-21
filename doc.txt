@@ -1,0 +1,32 @@
+. Notifications main clear all ka button dalna hai.
+4. Admin panel kay tables main search ki field add karni hai.
+5. Database main data kay sath date or time bhi bhejna hai.
+6. Redeem points or cash ki functionality lagani hai.
+7. Date or time kay according data sort karna hai.
+
+
+
+completed:
+1. Sidebar ka masla hal karna hai mobile kay liay.
+2. Signup ka masla hal karna hai.
+
+
+Pages
+
+Home
+Services-
+SEO 
+WEB development
+Digital Marketing
+Content writing
+About us
+contact us
+write for us
+
+
+CMS
+Wordpress 
+Shopify
+Magento
+
+

@@ -1,0 +1,66 @@
+const ServiceData = [
+    {
+        id: 1,
+        name: "Service 1",
+        bgColor: "white",
+        bgCardColor: "bg-red-600",
+        textColor: "text-white",
+        description: "This is service 1",
+        price: 10.99,
+        image: "https://images.pexels.com/photos/10670121/pexels-photo-10670121.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load",
+    },
+    {
+        id: 2,
+        name: "Service 2",
+        bgColor: "white",
+        bgCardColor: "bg-red-600",
+        textColor: "text-white",
+        description: "This is service 2",
+        price: 22.00,
+        image: "https://images.pexels.com/photos/19959456/pexels-photo-19959456/free-photo-of-aerial-view-of-an-italian-town-in-mountains.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load",
+    },
+    {
+        id: 3,
+        name: "Service 3",
+        bgColor: "white",
+        bgCardColor: "bg-red-600",
+        textColor: "text-white",
+        description: "This is service 3",
+        price: 15.99,
+        image: "https://images.pexels.com/photos/21330481/pexels-photo-21330481/free-photo-of-photo-of-a-basketball-hoop.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load",
+    },
+
+    {
+        id: 4,
+        name: "Service 1",
+        bgColor: "white",
+        bgCardColor: "bg-red-600",
+        textColor: "text-white",
+        description: "This is service 1",
+        price: 10.99,
+        image: "https://images.pexels.com/photos/10670121/pexels-photo-10670121.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load",
+    },
+    {
+        id: 5,
+        name: "Service 2",
+        bgColor: "white",
+        bgCardColor: "bg-red-600",
+        textColor: "text-white",
+        description: "This is service 2",
+        price: 22.00,
+        image: "https://images.pexels.com/photos/19959456/pexels-photo-19959456/free-photo-of-aerial-view-of-an-italian-town-in-mountains.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load",
+    },
+    {
+        id: 6,
+        name: "Service 3",
+        bgColor: "white",
+        bgCardColor: "bg-red-600",
+        textColor: "text-white",
+        description: "This is service 3",
+        price: 15.99,
+        image: "https://images.pexels.com/photos/21330481/pexels-photo-21330481/free-photo-of-photo-of-a-basketball-hoop.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load",
+    },
+
+]
+
+export default ServiceData;
